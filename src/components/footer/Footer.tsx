@@ -49,7 +49,7 @@ const Footer: React.FC<FooterProps> = ({ onShowHistory }) => {
             <button
               type="button"
               className="cursor-pointer hover:text-text transition-colors"
-              onClick={() => openUrl("https://tashanto.com")}
+              onClick={() => openUrl("https://kothabunon.org")}
             >
               {t("footer.madeBy")}
             </button>

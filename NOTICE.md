@@ -1,6 +1,6 @@
 ﻿# Notice and credits
 
-**Kothabunon** is made by **TA Shanto** ([tashanto.com](https://tashanto.com)) and contributors.
+**Kothabunon** is made by **TA Shanto** ([kothabunon.org](https://kothabunon.org)) and contributors.
 
 ## Built on
 

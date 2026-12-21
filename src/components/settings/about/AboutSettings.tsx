@@ -53,7 +53,7 @@ export const AboutSettings: React.FC = () => {
           <Button
             variant="primary"
             size="md"
-            onClick={() => openUrl("https://tashanto.com")}
+            onClick={() => openUrl("https://kothabunon.org")}
           >
             {t("settings.about.madeBy.button")}
           </Button>
