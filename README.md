@@ -1,5 +1,5 @@
 ﻿<p align="center">
-  <img src="https://raw.githubusercontent.com/Kothabunon/Kothabunon/main/assets/brand/lockups/Kothabunon-horizontal-light.svg" alt="Kothabunon" width="380">
+  <img src="https://raw.githubusercontent.com/Bunon-Fabrics/kothabunon-core/main/assets/brand/lockups/kothabunon-horizontal-light.svg" alt="Kothabunon" width="380">
 </p>
 
 <p align="center">
@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://Kothabunon.tashanto.com">Website</a> ·
-  <a href="https://Kothabunon.tashanto.com/download.html">Download</a> ·
-  <a href="https://Kothabunon.tashanto.com/docs/index.html">Docs</a> ·
-  <a href="https://github.com/Kothabunon/Kothabunon">Roadmap</a>
+  <a href="https://kothabunon.org">Website</a> ·
+  <a href="https://kothabunon.org/download.html">Download</a> ·
+  <a href="https://kothabunon.org/docs/index.html">Docs</a> ·
+  <a href="https://github.com/Bunon-Fabrics/kothabunon-desktop">Roadmap</a>
 </p>
 
 ---
@@ -19,11 +19,11 @@
 ## Install
 
 ```bash
-curl -fsSL https://Kothabunon.tashanto.com/install.sh | sh      # macOS, Linux
+curl -fsSL https://kothabunon.org/install.sh | sh      # macOS, Linux
 ```
 
 ```powershell
-irm https://Kothabunon.tashanto.com/install.ps1 | iex           # Windows
+irm https://kothabunon.org/install.ps1 | iex           # Windows
 ```
 
 ## Features
