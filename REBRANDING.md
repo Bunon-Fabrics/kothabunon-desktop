@@ -25,7 +25,7 @@ This repository is a fork of **Kothalipi/kothalipi-desktop** (the Tauri 2 deskto
 - Renamed npm package: `kothalipi-desktop` → `kothabunon-desktop`
 - Renamed all `Kothalipi`/`কোথালিপি` → `Kothabunon`/`কথাবুনন` in `.rs`, `.ts`, `.tsx`, `.js`, `.css`, `.sh`, `.py`, `.nsi` files
 - Updated environment variable `KOTHALIPI_KEYS` → `KOTHABUNON_KEYS`
-- Updated updater URLs from `kothalipi.tashanto.com` → `kothabunon.org`
+- Updated updater URLs from `kothalipi.kothabunon.org` → `kothabunon.org`
 - Renamed component files: `KothalipiLogo.tsx` → `KothabunonLogo.tsx`, etc.
 - Renamed Rust module: `kothalipi_models.rs` → `kothabunon_models.rs`
 - Renamed asset files: `kothalipi.png` → `kothabunon.png`, `kothalipi_warning.png` → `kothabunon_warning.png`

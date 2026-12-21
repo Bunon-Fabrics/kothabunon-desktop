@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://kothabunon.org">Website</a> ·
-  <a href="https://kothabunon.org/download.html">Download</a> ·
-  <a href="https://kothabunon.org/docs/index.html">Docs</a> ·
+  <a href="https://kotha.bunonfabrics.com">Website</a> ·
+  <a href="https://kotha.bunonfabrics.com/download.html">Download</a> ·
+  <a href="https://kotha.bunonfabrics.com/docs/index.html">Docs</a> ·
   <a href="https://github.com/Bunon-Fabrics/kothabunon-desktop">Roadmap</a>
 </p>
 
@@ -19,11 +19,11 @@
 ## Install
 
 ```bash
-curl -fsSL https://kothabunon.org/install.sh | sh      # macOS, Linux
+curl -fsSL https://kotha.bunonfabrics.com/install.sh | sh      # macOS, Linux
 ```
 
 ```powershell
-irm https://kothabunon.org/install.ps1 | iex           # Windows
+irm https://kotha.bunonfabrics.com/install.ps1 | iex           # Windows
 ```
 
 ## Features
