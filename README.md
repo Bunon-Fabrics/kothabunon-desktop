@@ -1,5 +1,5 @@
 ﻿<p align="center">
-  <img src="https://raw.githubusercontent.com/Bunon-Fabrics/kothabunon-core/main/assets/brand/kothabunon-banner.webp" alt="Kothabunon" width="100%">
+  <img src="https://raw.githubusercontent.com/Bunon-Fabrics/kothabunon-core/main/assets/brand/banner.jpeg" alt="Kothabunon" width="100%">
 </p>
 
 <p align="center">
@@ -53,9 +53,7 @@ CMAKE_POLICY_VERSION_MINIMUM=3.5 bun run tauri dev
 To see every screen in a browser without building the app, run `bun run dev` and open
 `http://localhost:1420/?mock`.
 
-## Made by
 
-**TA Shanto** · [tashanto.com](https://tashanto.com) · [GitHub](https://github.com/iamtashanto)
 
 ## Credits
 
@@ -66,7 +64,8 @@ branding) is Kothabunon's own. See [NOTICE.md](NOTICE.md).
 
 ## License
 
-[MIT](LICENSE). Copyright (c) 2025 CJ Pais; (c) 2026 TA Shanto and Kothabunon contributors.
+[MIT](LICENSE)
+
 
 
 
