@@ -1,9 +1,9 @@
 ﻿<p align="center">
-  <img src="https://raw.githubusercontent.com/Bunon-Fabrics/kothabunon-core/main/assets/brand/lockups/kothabunon-horizontal-light.svg" alt="Kothabunon" width="380">
+  <img src="https://raw.githubusercontent.com/Bunon-Fabrics/kothabunon-core/main/assets/brand/kothabunon-banner.webp" alt="Kothabunon" width="100%">
 </p>
 
 <p align="center">
-  <b>Kothabunon</b>: open-source voice typing in <b>Bangla and English</b><br>
+  <b>Kothabunon</b> (কথাবুনন) — এসো বাংলায় কথা বুনি।<br>Open-source voice typing in <b>Bangla and English</b><br>
   for macOS, Windows and Linux. Hold a key, speak, and your words appear in any app.
 </p>
 
@@ -67,4 +67,6 @@ branding) is Kothabunon's own. See [NOTICE.md](NOTICE.md).
 ## License
 
 [MIT](LICENSE). Copyright (c) 2025 CJ Pais; (c) 2026 TA Shanto and Kothabunon contributors.
+
+
 
