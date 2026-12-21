@@ -46,7 +46,7 @@ export const AboutSettings: React.FC = () => {
         <ShowWhatsNewOnUpdate descriptionMode="tooltip" grouped={true} />
 
         <SettingContainer
-          title={t("settings.about.madeBy.title")}
+          title={<span className="text-orange-500 font-semibold">{t("settings.about.madeBy.title")}</span>}
           description={t("settings.about.madeBy.description")}
           grouped={true}
         >
@@ -68,7 +68,7 @@ export const AboutSettings: React.FC = () => {
             variant="secondary"
             size="md"
             onClick={() =>
-              openUrl("https://github.com/Kothabunon/Kothabunon-desktop")
+              openUrl("https://github.com/Bunon-Fabrics/kothabunon-desktop")
             }
           >
             {t("settings.about.sourceCode.button")}

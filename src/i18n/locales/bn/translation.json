@@ -448,8 +448,8 @@
         "button": "GitHub-এ দেখুন"
       },
       "madeBy": {
-        "title": "তৈরি করেছেন TA Shanto",
-        "description": "কথালিপি বাংলাদেশে TA Shanto-র ডিজাইন ও তৈরি।",
+        "title": "তৈরি করেছেন নজরুল আহসান নাঈম",
+        "description": "কথাবুনন বাংলাদেশে নজরুল আহসান নাঈম কর্তৃক ডিজাইন ও তৈরিকৃত।",
         "button": "kothabunon.org"
       },
       "whatsNewUpdates": {
@@ -1047,7 +1047,7 @@
     "updateAvailableShort": "আপডেট আছে",
     "upToDate": "সর্বশেষ",
     "checkForUpdates": "আপডেট দেখুন",
-    "madeBy": "তৈরি করেছেন TA Shanto",
+    "madeBy": "তৈরি করেছেন নাসরুল আহসান নাঈম (Nasrul Ahsan Nayem)",
     "updateCheckingDisabled": "Update Checking Disabled",
     "downloading": "Downloading... {{progress}}%",
     "installing": "Installing...",
