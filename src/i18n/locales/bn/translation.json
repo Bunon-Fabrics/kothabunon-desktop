@@ -1,0 +1,1246 @@
+﻿{
+  "tray": {
+    "startTranscribeBangla": "🎙️ বাংলায় লিখুন",
+    "startTranscribeEnglish": "🎙️ ইংরেজিতে লিখুন",
+    "startTranscribeTranslate": "✨ বাংলা থেকে ইংরেজি অনুবাদ",
+    "finishTranscription": "⏹️ লেখা শেষ (টাইপ করুন)",
+    "settings": "সেটিংস...",
+    "checkUpdates": "আপডেট দেখুন...",
+    "copyLastTranscript": "শেষ লেখা কপি করুন",
+    "unloadModel": "মডেল বন্ধ করুন",
+    "model": "মডেল",
+    "quit": "বন্ধ করুন",
+    "cancel": "বাতিল",
+    "language": "ভাষা",
+    "autoLanguage": "স্বয়ংক্রিয়",
+    "otherLanguages": "অন্যান্য ভাষা",
+    "secureInputWarning": "⚠ সিকিউর ইনপুটের কারণে শর্টকাট কাজ করছে না"
+  },
+  "sidebar": {
+    "general": "সাধারণ",
+    "models": "মডেল",
+    "advanced": "উন্নত",
+    "postProcessing": "লেখা সাজানো",
+    "history": "ইতিহাস",
+    "meetings": "মিটিং নোট",
+    "about": "পরিচিতি",
+    "debug": "Debug"
+  },
+  "onboarding": {
+    "shell": {
+      "back": "পিছনে",
+      "continue": "এগিয়ে যান",
+      "progress": "ধাপ {{step}}, মোট {{count}}"
+    },
+    "permissions": {
+      "microphone": {
+        "name": "মাইক্রোফোন",
+        "why": "যাতে কথালিপি আপনার কথা শুনতে পারে। কণ্ঠ এই কম্পিউটারেই লেখায় বদলায়, কোথাও আপলোড হয় না।"
+      },
+      "accessibility": {
+        "name": "অ্যাক্সেসিবিলিটি",
+        "why": "যাতে আপনার কি সব অ্যাপে কাজ করে, আর কার্সর যেখানে সেখানে কথালিপি লেখা বসাতে পারে।"
+      },
+      "titleMac": "দুটো অনুমতি, তারপরই তৈরি",
+      "titleWindows": "একটা অনুমতি, তারপরই তৈরি",
+      "subtitleMac": "শোনা ও লেখার আগে macOS অনুমতি চায়।",
+      "subtitleWindows": "শোনার আগে Windows অনুমতি চায়।",
+      "allow": "অনুমতি দিন",
+      "openSettings": "সেটিংস খুলুন",
+      "allowed": "দেওয়া হয়েছে",
+      "waiting": "অপেক্ষা",
+      "turnOnMac": "সিস্টেম সেটিংসে কথালিপি চালু করুন, তারপর এখানে ফিরে আসুন।",
+      "turnOnWindows": "Windows সেটিংসে মাইক্রোফোন চালু করুন, তারপর এখানে ফিরে আসুন।",
+      "hintBoth": "এগোতে দুটোই অনুমতি দিন",
+      "hintMicrophone": "এগোতে মাইক্রোফোনের অনুমতি দিন",
+      "welcomeBack": "আবার স্বাগতম। যেখানে ছিলেন সেখান থেকেই শুরু।",
+      "errors": {
+        "checkFailed": "Failed to check permissions. Please try again.",
+        "requestFailed": "Failed to request permission. Please try again."
+      },
+      "relaunch": "Shortcut not responding after this? <relaunch>Relaunch Kothabunon</relaunch> and you'll land right back here."
+    },
+    "Kothabunon": {
+      "listen": {
+        "title": "কীভাবে শুনবে, বেছে নিন",
+        "sub": "সেটিংসে গিয়ে যখন খুশি বদলাতে পারবেন।",
+        "offline": {
+          "tag": "অফলাইন",
+          "title": "ফ্রি",
+          "body": "ইন্টারনেট ছাড়াই চলে। আপনার কণ্ঠ এই কম্পিউটার ছেড়ে যায় না। একবার প্রায় ৮১০ MB বাংলা মডেল ডাউনলোড করতে হয়।"
+        },
+        "cloud": {
+          "tag": "ক্লাউড",
+          "title": "সবচেয়ে নির্ভুল",
+          "body": "আপনার নিজের ফ্রি Google Gemini কি, অথবা ChatGPT ব্যবহার করে। বাংলা-ইংরেজি মিশিয়ে বললে সবচেয়ে ভালো। ক্লাউড উত্তর না দিলে নিজে থেকেই অফলাইনে চলে যায়।"
+        },
+        "suggestCloud": "এই কম্পিউটারের জন্য সুপারিশ ({{ram}} GB)",
+        "suggestOffline": "এই কম্পিউটারে ভালো চলবে ({{ram}} GB)"
+      },
+      "cloud": {
+        "title": "আপনার API কি দিন",
+        "sub": "রেকর্ডিং সরাসরি আপনার বেছে নেওয়া প্রোভাইডারের কাছে যায়। কি এই কম্পিউটারেই থাকে।",
+        "gemini": {
+          "note": "দৈনিক সীমাসহ ফ্রি। বাংলার জন্য সেরা।",
+          "name": "Google Gemini"
+        },
+        "openai": {
+          "note": "ঐচ্ছিক। Gemini-র সীমা শেষ হলে এটা কাজে লাগে।",
+          "name": "OpenAI (ChatGPT)"
+        },
+        "getFreeKey": "ফ্রি কি নিন",
+        "getKey": "কি নিন",
+        "keyLabel": "{{name}} API কি",
+        "placeholder": "কি পেস্ট করুন",
+        "check": "যাচাই",
+        "ok": "কি কাজ করছে",
+        "needOne": "অন্তত একটা কাজ করা কি দিন, অথবা পিছনে গিয়ে অফলাইন বেছে নিন।",
+        "fallback": "সব কি-এর সীমা শেষ হলে বা ইন্টারনেট না থাকলে কথালিপি অফলাইন মডেল ব্যবহার করে।",
+        "claudeNote": "Claude অডিও শুনতে পারে না, তবে লেখা সাজিয়ে দিতে পারে: সেটিংস → লেখা সাজানো।"
+      },
+      "voices": {
+        "title": "ভয়েস মডেল ডাউনলোড করুন",
+        "subOffline": "বাংলা মডেল দরকার। ইংরেজি কি-এর জন্য ইংরেজি মডেল সুপারিশ করা হয়।",
+        "subCloud": "সুপারিশ: একটা অফলাইন মডেল রাখুন, ক্লাউড না চললেও লেখা থামবে না।",
+        "bangla": {
+          "name": "বাংলা",
+          "options": {
+            "qwen": {
+              "note": "সবচেয়ে নির্ভুল, দ্রুত। ১,১৭৪ ঘণ্টা বাংলা কথায় ট্রেইন করা",
+              "name": "Qwen3-ASR 0.6B Bangla"
+            },
+            "bengaliai": {
+              "note": "পড়ে শোনানো কথায় ভালো, একটু ধীর",
+              "name": "Bengali.AI Whisper Medium"
+            }
+          }
+        },
+        "english": {
+          "name": "ইংরেজি",
+          "options": {
+            "parakeet": {
+              "note": "সবচেয়ে নির্ভুল ইংরেজি, খুব দ্রুত",
+              "name": "Parakeet 0.6B"
+            },
+            "whisperSmall": {
+              "note": "হালকা, পুরনো কম্পিউটারের জন্য ভালো",
+              "name": "Whisper Small (English)"
+            },
+            "whisperBase": {
+              "note": "সবচেয়ে ছোট, কম মেমরির জন্য",
+              "name": "Whisper Base (English)"
+            }
+          }
+        },
+        "download": "ডাউনলোড",
+        "ready": "তৈরি",
+        "required": "আবশ্যক",
+        "recommended": "সুপারিশকৃত",
+        "skip": "এখন থাক",
+        "continueWhile": "ডাউনলোড চলাকালেই এগিয়ে যেতে পারেন।",
+        "autoDownloadHint": "এগিয়ে গেলে নির্বাচিত মডেলগুলো ব্যাকগ্রাউন্ডে স্বয়ংক্রিয়ভাবে ডাউনলোড হবে।",
+        "downloadAndContinue": "ডাউনলোড ও এগিয়ে যান",
+        "modePair": "সেরা জোড়া (বাংলা + ইংরেজি)",
+        "modeSingle": "একক মডেল (দুটিই একসাথে)",
+        "singleTitle": "বাংলা ও ইংরেজি",
+        "singleBadge": "অল-ইন-ওয়ান",
+        "needBangla": "এগোতে বাংলা মডেল ডাউনলোড করুন।",
+        "bestHere": "এই কম্পিউটারের জন্য সেরা",
+        "device": "{{chip}} · {{ram}} GB মেমরি",
+        "thisComputer": "এই কম্পিউটার",
+        "lightHint": "এখানে ক্লাউড মোডে সবচেয়ে নির্ভুল ফল পাবেন",
+        "more": "অন্যান্য মডেল ({{count}})",
+        "fewer": "কম দেখান",
+        "size": "{{mb}} MB",
+        "downloading": "{{percent}}%"
+      },
+      "keys": {
+        "title": "আপনার কি",
+        "sub": "কি চেপে ধরুন, বলুন, ছেড়ে দিন। বদলাতে কি-তে ক্লিক করুন।",
+        "conflictsTitle": "macOS এই কি-গুলো অন্য কাজে ব্যবহার করছে",
+        "globe": "Keyboard সেটিংসে “Press 🌐 key to” অপশনটা “Do Nothing” করুন।",
+        "dictationRight": "Keyboard → Dictation-এ শর্টকাট “Press Right Command Key Twice” থেকে বদলান।",
+        "dictationFn": "Keyboard → Dictation-এ শর্টকাট 🌐 কি থেকে সরান।",
+        "open": "Keyboard সেটিংস খুলুন",
+        "recheck": "আবার দেখুন",
+        "allClear": "কোনো সমস্যা নেই। আপনার কি তৈরি।",
+        "fixFirst": "এগুলো ঠিক করুন, তবেই সব অ্যাপে কি কাজ করবে।"
+      }
+    },
+    "customModelDescription": "Not officially supported",
+    "migration": {
+      "title": "Your models need an update",
+      "description": "Kothabunon now uses a newer kind of model. Download the new version to keep transcribing. Old versions will be removed.",
+      "replaces": "Replaces {{name}}",
+      "oldFormat": "Old format",
+      "failed": "Download failed",
+      "retry": "Try again",
+      "chooseAnother": "Choose a different model",
+      "download": "Download models ({{size}})",
+      "continue": "Continue"
+    },
+    "models": {
+      "small": {
+        "name": "Whisper Small",
+        "description": "Fast and fairly accurate."
+      },
+      "medium": {
+        "name": "Whisper Medium",
+        "description": "Good accuracy, medium speed"
+      },
+      "turbo": {
+        "name": "Whisper Turbo",
+        "description": "Balanced accuracy and speed."
+      },
+      "large": {
+        "name": "Whisper Large",
+        "description": "Good accuracy, but slow."
+      },
+      "breeze-asr": {
+        "name": "Breeze ASR",
+        "description": "Optimized for Taiwanese Mandarin. Code-switching support."
+      }
+    },
+    "errors": {
+      "selectModel": "Failed to select model"
+    },
+    "welcome": {
+      "title": "Speak instead of typing, in any app",
+      "subtitle": "Pick the languages you will dictate in",
+      "languagesLabel": "Languages",
+      "noMatch": "No language matches “{{query}}”. Kothabunon's models cover about 100 languages; more are in settings.",
+      "appLanguage": "App language",
+      "menusIn": "Menus in <b>{{language}}</b>",
+      "chinese": {
+        "question": "You speak {{languages}}. Which characters should Kothabunon write?",
+        "label": "Chinese characters",
+        "zh-Hans": "Simplified",
+        "zh-Hant": "Taiwan",
+        "zh-HK": "Hong Kong"
+      },
+      "hint": {
+        "pickOne": "Pick at least one language",
+        "weak_one": "{{languages}}: no model hears it well yet",
+        "weak_other": "{{languages}}: no model hears these well yet"
+      }
+    },
+    "download": {
+      "checking": "Checking the download…",
+      "ready": "{{name}} is ready",
+      "failed": "Download stopped",
+      "downloading": "Downloading {{name}}",
+      "progress": "{{done}} of {{total}}",
+      "progressLeft": "{{done}} of {{total}}, {{time}} left",
+      "checkingName": "Checking {{name}}",
+      "checkingDetail": "Making sure the download is complete",
+      "stopped": "{{name}} stopped downloading",
+      "retryDetail": "Retry picks up where it stopped",
+      "retryDownload": "Retry download",
+      "cardProgress": "Downloading {{percent}}%, {{done}} of {{total}}",
+      "timeLeft": "{{time}} left",
+      "speedLeft": "{{speed}}, {{time}} left"
+    },
+    "model": {
+      "title": "Choose a speech model",
+      "subtitle": "The speech model turns your speech into text, right on this computer",
+      "label": "Speech model",
+      "lines": {
+        "recommended": "The best balance of speed and accuracy for your languages",
+        "faster": "Quicker, with a few more mistakes",
+        "accurate": "Fewest mistakes, but slower"
+      },
+      "shorts": {
+        "recommended": "Best balance for you",
+        "faster": "Quicker, a few more mistakes",
+        "accurate": "Fewest mistakes, but slower"
+      },
+      "model": "Model",
+      "showAll": "Show all {{count}} models",
+      "download": "Download {{size}}",
+      "downloadInstead": "Download {{size}} instead",
+      "pauses": "{{name}} pauses at {{percent}}%",
+      "resumeLater": "Pick it again to pick up where it left off",
+      "hint": "Downloads while you finish setup"
+    },
+    "demo": {
+      "title": "Talk in any app, with one shortcut",
+      "hold": "<0>Click where you’d type.</0> <1>Hold your shortcut and talk.</1> <2>Let go, and your words appear.</2>",
+      "tap": "<0>Click where you’d type.</0> <1>Tap your shortcut and talk.</1> <2>Tap again, and your words appear.</2>",
+      "apps": {
+        "messages": "Messages",
+        "notes": "Notes"
+      },
+      "chat": "Are you still coming tonight?",
+      "noteTitle": "Weekend plans",
+      "screenLabel": "A laptop: someone clicks into an app, presses the shortcut and talks, and the words appear where they clicked.",
+      "change": "Change",
+      "yourShortcut": "Your shortcut is",
+      "pressKeys": "Press the new keys",
+      "addKey": "Now add a key",
+      "cancel": "Cancel",
+      "tryIt": "Try it yourself"
+    },
+    "try": {
+      "title": "Give it a try!",
+      "subtitle": "Kothabunon's in the corner to help walk you through it",
+      "noteLabel": "Note",
+      "placeholder": "New note",
+      "hold": "Hold <keys/> and talk.",
+      "tapNext": "Now tap <keys/> once, then talk.",
+      "letGo": "Let go of <keys/> when you're done.",
+      "tapAgain": "Tap <keys/> again when you're done.",
+      "watch": "Watch the note.",
+      "changeKeys": "Change your shortcut, {{keys}}",
+      "doneHold": "High five! That's holding.",
+      "doneHoldNext": "Next, the hands-free way.",
+      "doneTap": "Up top! That's tapping.",
+      "doneTapNext": "Now try holding them while you talk.",
+      "giveFive": "You got it! Give me five",
+      "highFive": "High five",
+      "slowLine": "{{name}} took {{wait}} on this computer. <faster>Try a faster model</faster>",
+      "nothingTyped": "Hmm, nothing landed.",
+      "nothingTypedSub": "Click into the note first, then try again.",
+      "silent": "I didn't hear anything.",
+      "silentSub": "No sound came from this microphone. Try another:",
+      "noWords": "I didn't catch any words.",
+      "noWordsSub": "Try again, and say a whole sentence.",
+      "finish": "Finish",
+      "skip": "Skip",
+      "seconds": "{{value}}s"
+    },
+    "done": {
+      "title": "You're all set",
+      "subMac": "Kothabunon's in your menu bar now. Hold or tap <keys/> in any app to talk.",
+      "subTray": "Kothabunon's in your system tray now. Hold or tap <keys/> in any app to talk.",
+      "hint": "You can change these later in Settings",
+      "highFiveLabel": "High five",
+      "atLogin": "Start Kothabunon when I log in",
+      "finish": "Done",
+      "panel": {
+        "name": "Kothabunon",
+        "ready": "Ready",
+        "languages": "Languages",
+        "model": "Speech model",
+        "shortcut": "Shortcut",
+        "changeLanguages": "Change languages, {{languages}}",
+        "changeModel": "Change speech model, {{model}}"
+      }
+    },
+    "linux": {
+      "tryIt": "Not working? <guide>Linux setup guide</guide>",
+      "done": "Not working in other apps? <guide>Linux setup guide</guide>"
+    }
+  },
+  "settings": {
+    "general": {
+      "title": "সাধারণ",
+      "shortcut": {
+        "bindings": {
+          "transcribe_bangla": {
+            "name": "বাংলা কি",
+            "description": "চেপে ধরে বাংলায় বলুন। আপনার বাংলা মডেল ব্যবহার হয়; বাংলা-ইংরেজি মেশানো কথাও চলবে।"
+          },
+          "transcribe_english": {
+            "name": "ইংরেজি কি",
+            "description": "চেপে ধরে ইংরেজিতে বলুন।"
+          },
+          "transcribe": {
+            "name": "ট্রান্সক্রাইব শর্টকাট",
+            "description": "আপনার বাছাই করা মডেল ও ভাষায় রেকর্ড করে লেখার শর্টকাট।"
+          },
+          "cancel": {
+            "name": "বাতিল শর্টকাট",
+            "description": "চলমান রেকর্ডিং বাতিল করার শর্টকাট।"
+          },
+          "transcribe_with_post_process": {
+            "name": "Post-Processing Hotkey",
+            "description": "Optional: A dedicated hotkey that always applies AI post-processing to your transcription."
+          }
+        },
+        "title": "Kothabunon Shortcuts",
+        "description": "Configure keyboard shortcuts to trigger speech-to-text recording",
+        "loading": "Loading shortcuts...",
+        "none": "No shortcuts configured",
+        "notFound": "Shortcut not found",
+        "pressKeys": "Press keys...",
+        "errors": {
+          "set": "Failed to set shortcut: {{error}}"
+        }
+      },
+      "language": {
+        "title": "Language",
+        "description": "Select the language for speech recognition. Auto will automatically determine the language, while selecting a specific language can improve accuracy for that language.",
+        "searchPlaceholder": "Search languages...",
+        "noResults": "No languages found",
+        "auto": "Auto",
+        "autoUnavailable": {
+          "title": "Auto is disabled",
+          "oneLanguage": "Only one of your languages works with this model",
+          "undetectable": "Not available with {{languages}}",
+          "noMatch": "None of your languages work with this model"
+        },
+        "detectorMissingTitle": "Auto needs a separate download",
+        "detectorMissing": "This model can't tell which language you're speaking. Auto needs a small language detector to figure it out",
+        "stopDetectorDownload": "Stop downloading the language detector"
+      },
+      "preferredLanguages": {
+        "title": "Preferred Languages",
+        "description": "The languages you speak. Kothabunon uses them to recommend models.",
+        "noMatch": "No language matches “{{query}}”",
+        "weak": "No model recognizes {{languages}} well yet."
+      },
+      "shortcutActivation": {
+        "title": "Shortcut Behavior",
+        "description": "Choose how the transcribe shortcut starts and stops recording.",
+        "options": {
+          "holdOrToggle": "Auto",
+          "pushToTalk": "Hold",
+          "toggle": "Toggle"
+        },
+        "descriptions": {
+          "hold_or_toggle": "Hold to record or tap to toggle",
+          "push_to_talk": "Records while you hold the shortcut",
+          "toggle": "Tap the shortcut to start recording, tap again to stop"
+        }
+      }
+    },
+    "languages": {
+      "title": "ভাষা"
+    },
+    "sound": {
+      "title": "সাউন্ড",
+      "microphone": {
+        "title": "Microphone",
+        "description": "Select your preferred microphone device",
+        "placeholder": "Select microphone...",
+        "loading": "Loading..."
+      },
+      "channel": {
+        "title": "Input Channel",
+        "description": "Select which input channel to record from. Use this if your audio interface has multiple inputs.",
+        "average": "Average all channels",
+        "channel": "Channel {{n}}"
+      },
+      "audioFeedback": {
+        "label": "Audio Feedback",
+        "description": "Play sound when recording starts and stops"
+      },
+      "outputDevice": {
+        "title": "Output Device",
+        "description": "Select your preferred audio output device for feedback sounds",
+        "placeholder": "Select output device...",
+        "loading": "Loading..."
+      },
+      "volume": {
+        "title": "Volume",
+        "description": "Adjust the volume of audio feedback sounds"
+      }
+    },
+    "about": {
+      "title": "পরিচিতি",
+      "version": {
+        "title": "ভার্সন",
+        "description": "কথালিপির বর্তমান ভার্সন"
+      },
+      "sourceCode": {
+        "title": "সোর্স কোড",
+        "description": "কোড দেখুন ও অবদান রাখুন",
+        "button": "GitHub-এ দেখুন"
+      },
+      "madeBy": {
+        "title": "তৈরি করেছেন TA Shanto",
+        "description": "কথালিপি বাংলাদেশে TA Shanto-র ডিজাইন ও তৈরি।",
+        "button": "tashanto.com"
+      },
+      "whatsNewUpdates": {
+        "label": "Show What's New",
+        "description": "Show release notes after Kothabunon updates"
+      },
+      "appDataDirectory": {
+        "title": "App Data Directory",
+        "description": "Location where Kothabunon stores its data"
+      },
+      "acknowledgments": {
+        "title": "Acknowledgments",
+        "ggml": {
+          "title": "ggml",
+          "description": "High-performance tensor library for on-device machine learning inference",
+          "details": "Kothabunon's local speech-to-text is built on transcribe.cpp and ggml. Thanks to Georgi Gerganov and contributors."
+        },
+        "base": {
+          "title": "Handy",
+          "description": "Kothabunon's engine began as Handy by CJ Pais (MIT). Thank you.",
+          "button": "View Handy"
+        }
+      }
+    },
+    "Kothabunon": {
+      "title": "শোনা",
+      "mode": {
+        "title": "প্রাথমিক ইঞ্জিন (কোনটি আগে চলবে)",
+        "description": "ক্লাউড (Gemini / OpenAI) আগে চলবে নাকি লোকাল অফলাইন মডেল আগে চলবে তা বেছে নিন। নিচে প্রতিটি ইঞ্জিন আলাদাভাবে চালু/বন্ধ এবং অটোমেটিক ফলব্যাক নিয়ন্ত্রণ করতে পারবেন।",
+        "offline": "অফলাইন (ফ্রি)",
+        "cloud": "ক্লাউড (আপনার কি)",
+        "offlineFirst": "লোকাল মডেল আগে (অফলাইন → ক্লাউড ফলব্যাক)",
+        "cloudFirst": "ক্লাউড API আগে (Gemini/OpenAI → লোকাল ফলব্যাক)"
+      },
+      "engineControls": {
+        "localModel": {
+          "label": "লোকাল অফলাইন মডেল ব্যবহার করুন",
+          "description": "লোকাল মডেল ডাউনলোড করা থাকলেও সেটি ব্যবহার বা ফলব্যাক করতে না চাইলে এটি বন্ধ করে দিন (শুধু ক্লাউড চলবে)।"
+        },
+        "fallback": {
+          "label": "অটোমেটিক ব্যাকআপ ফলব্যাক",
+          "description": "প্রাথমিক ইঞ্জিন ব্যর্থ হলে বা লিমিট শেষ হলে স্বয়ংক্রিয়ভাবে ব্যাকআপ ইঞ্জিনে (ক্লাউড ↔ লোকাল) চলে যাবে। শুধু প্রাথমিক ইঞ্জিন টেস্ট করতে এটি বন্ধ করুন।"
+        }
+      },
+      "cloud": {
+        "rowDescription": "এই ক্রমে চেষ্টা করা হয়। ব্যর্থ হলে পরের ইঞ্জিন, তারপর অফলাইন।",
+        "keyPlaceholder": "কি পেস্ট করুন",
+        "keySaved": "কি সেভ করা আছে। বদলাতে নতুনটা পেস্ট করুন।",
+        "keyLabel": "{{name}} API কি",
+        "modelLabel": "{{name}} মডেল",
+        "save": "যাচাই ও সেভ",
+        "getKey": "কি নিন",
+        "keyWorks": "কি কাজ করছে এবং সেভ হয়েছে",
+        "enabled": "চালু",
+        "moveUp": "আগে চেষ্টা করুন",
+        "moveDown": "পরে চেষ্টা করুন",
+        "usage": {
+          "title": "আজকের ব্যবহার",
+          "none": "আজ এখনো ক্লাউডে কিছু পাঠানো হয়নি।",
+          "line": "{{requests}}টি অনুরোধ · {{minutes}} মিনিট অডিও · {{failed}}টি ব্যর্থ",
+          "limit": "সীমা শেষ",
+          "retryIn": "{{time}} পরে আবার চেষ্টা করুন।",
+          "note": "Google ও OpenAI অ্যাপকে কি-এর বাকি কোটা জানায় না। এটি কথালিপির নিজের হিসাব; সঠিক সীমা আপনার প্রোভাইডারের পেজে দেখুন।",
+          "openGemini": "Gemini ব্যবহার ও সীমা",
+          "openOpenai": "OpenAI ব্যবহার"
+        },
+        "polish": {
+          "label": "স্মার্ট পলিশ",
+          "description": "লেখার পর Gemini বাংলা বানান ঠিক করে, ।  ? ও কমা বসায়, আর “এ”, “ইয়ে”-র মতো ফালতু শব্দ বাদ দেয়। আপনার নিজের কি দিয়ে লেখা (অডিও নয়) Google-এ যায়, আর প্রায় এক সেকেন্ড বেশি লাগে। ডিফল্টে বন্ধ।",
+          "needKey": "Google Gemini কি লাগবে। উপরের ক্লাউড ইঞ্জিনে একটা কি যোগ করে তারপর চালু করুন।"
+        },
+        "providers": {
+          "gemini": "Google Gemini",
+          "groq": "Groq Whisper (ফ্রি, সুপার ফাস্ট)",
+          "openai": "OpenAI (ChatGPT)"
+        }
+      },
+      "status": {
+        "activeEngine": "সক্রিয় ইঞ্জিন:",
+        "localOffline": "লোকাল মডেল (১০০% অফলাইন)",
+        "cloudApi": "{{provider}} (ক্লাউড API)",
+        "cloudFallback": "ক্লাউড মোড (লোকাল মডেলে স্বয়ংক্রিয় ফলব্যাক)",
+        "voiceModel": "বর্তমান ভয়েস মডেল: {{name}} • ইন্টারনেট ছাড়া, ১০০% প্রাইভেট",
+        "connectedApi": "সংযুক্ত API: {{provider}} (মডেল: {{model}})",
+        "noKeyFallback": "এখনো কোনো API কি যোগ করা হয়নি। ডিকটেশন সরাসরি আপনার লোকাল মডেল ({{name}}) ব্যবহার করবে।",
+        "badgeOnDevice": "অন-ডিভাইস",
+        "badgeApiActive": "API সক্রিয়",
+        "badgeKeyNeeded": "কি প্রয়োজন",
+        "priority": "অগ্রাধিকার ক্রম:",
+        "postProcessActive": "এআই ভয়েস ট্রান্সলেশন: {{prompt}} (পোস্ট-প্রসেসিং)"
+      },
+      "banglaSpeech": {
+        "title": "বাংলা ও অনুবাদ",
+        "mixedEnglish": {
+          "label": "বাংলার মাঝে ইংরেজি শব্দ ইংরেজিতে রাখুন",
+          "description": "বাংলায় কথা বলার সময় যে ইংরেজি শব্দ বা টেকনিক্যাল টার্ম বলবেন, তা সঠিকভাবে ইংরেজি অক্ষরে বসবে (যেমন: \"আমি কালকে meeting-এ যাব\")। শুধুমাত্র বাংলা অক্ষরে লিখতে এটি বন্ধ করুন।"
+        },
+        "translateHint": {
+          "geminiReady": "আপনার Google Gemini API কি দিয়ে রিয়েল-টাইম অনুবাদ সক্রিয় আছে — কোনো বাড়তি বড় লোকাল মডেল ডাউনলোড করতে হবে না।",
+          "localReady": "{{model}} দিয়ে অফলাইন অনুবাদ সক্রিয় আছে। আরও দ্রুত ও স্বাভাবিক অনুবাদের জন্য উপরে একটি ফ্রি Gemini API কি যোগ করুন।",
+          "needGemini": "বাংলা কথা সরাসরি ইংরেজিতে অনুবাদ করতে উপরে একটি ফ্রি Google Gemini API কি যোগ করুন।",
+          "needEngine": "তাৎক্ষণিক অনুবাদের জন্য উপরে একটি ফ্রি Google Gemini API কি যোগ করুন, অথবা ১০০% অফলাইন অনুবাদের জন্য Whisper Large v3 ডাউনলোড করুন।"
+        },
+        "appAwareTone": {
+          "label": "অ্যাপ অনুযায়ী টোন ও ফরম্যাটিং",
+          "description": "যে অ্যাপে লিখছেন তা বুঝে স্বয়ংক্রিয়ভাবে স্টাইল বদলাবে: WhatsApp/Messenger-এ স্বাভাবিক বাংলিশ, Mail/Docs-এ প্রফেশনাল ফর্মাল, আর Cursor/VS Code/Terminal-এ ডেভেলপার প্রম্পট।"
+        },
+        "vibeCoding": {
+          "label": "ভয়েস কোডিং মোড (Vibe Coding)",
+          "description": "বাংলা বা বাংলিশে আইডিয়া বললেই Cursor, Claude Code বা VS Code-এর জন্য ক্লিন, স্ট্রাকচার্ড ইংরেজি ডেভেলপার প্রম্পট তৈরি করে বসাবে।"
+        }
+      },
+      "dictionarySnippets": {
+        "title": "ব্যক্তিগত ডিকশনারি ও ভয়েস স্নিপেট",
+        "snippets": {
+          "title": "ভয়েস স্নিপেট (কুইক ট্রিগার)",
+          "description": "বাংলা বা ইংরেজিতে ছোট একটি ট্রিগার বলুন (যেমন: \"আমার ইমেইল\" বা \"meeting link\"), সাথে সাথে পুরো ইমেইল, ঠিকানা বা লিংক পেস্ট হয়ে যাবে।",
+          "triggerPlaceholder": "মুখের কথা (যেমন: আমার ইমেইল)",
+          "expansionPlaceholder": "যা পেস্ট হবে (যেমন: name@example.com)",
+          "add": "যোগ করুন",
+          "remove": "স্নিপেট মুছুন"
+        }
+      }
+    },
+    "meetings": {
+      "title": "বট-মুক্ত বাংলা-ইংরেজি মিটিং নোট",
+      "subtitle": "কোনো মিটিং বট ছাড়াই Zoom, Google Meet বা সরাসরি মিটিং রেকর্ড করুন। সাথে সাথে বাংলা-ইংরেজি ট্রান্সক্রিপ্ট, মূল পয়েন্ট ও করণীয় তালিকা (Action Items) পান।",
+      "titlePlaceholder": "মিটিংয়ের শিরোনাম (ঐচ্ছিক)",
+      "startRecording": "মিটিং রেকর্ডিং শুরু করুন",
+      "stopAndSummarize": "থামান ও সামারি করুন",
+      "summarizing": "ট্রান্সক্রাইব ও সামারি তৈরি হচ্ছে...",
+      "empty": "এখনো কোনো মিটিং নোট নেই। প্রথম বাংলা-ইংরেজি মিটিং রেকর্ড করতে \"মিটিং রেকর্ডিং শুরু করুন\" বাটনে ক্লিক করুন।",
+      "copy": "মার্কডাউন কপি",
+      "copied": "কপি হয়েছে",
+      "copyFailed": "মিটিং নোট কপি করা যায়নি",
+      "delete": "মিটিং নোট মুছুন",
+      "keyPoints": "মূল আলোচনার বিষয়",
+      "actionItems": "করণীয় তালিকা (Action Items)",
+      "showTranscript": "সম্পূর্ণ ট্রান্সক্রিপ্ট দেখুন",
+      "hideTranscript": "ট্রান্সক্রিপ্ট লুকান"
+    },
+    "modelSettings": {
+      "title": "{{model}} Settings"
+    },
+    "models": {
+      "title": "Models",
+      "changeLanguages": "Change languages",
+      "sections": {
+        "yours": "On this computer",
+        "fits": "For your languages",
+        "untested": "Untested"
+      },
+      "untestedNote": "Not tested with Kothabunon. They may be slower or make more mistakes.",
+      "untestedHidden_one": "{{count}} more model isn’t tuned for dictation. Search to find it.",
+      "untestedHidden_other": "{{count}} more models aren’t tuned for dictation. Search to find one.",
+      "emptyYours": "No models yet. Pick one below: it downloads, then Kothabunon uses it.",
+      "showMore": "Show {{count}} more",
+      "showFewer": "Show fewer",
+      "download": "Download and use",
+      "downloadingThenUse": "{{percent}}% of {{total}}, then switches",
+      "loading": "Loading…",
+      "deleteAsk": "Delete {{name}}? It frees {{size}}.",
+      "deleteAskActive": "Delete {{name}}? Kothabunon can’t transcribe until you pick another.",
+      "cancel": "Cancel",
+      "deleteModel": "Delete {{name}}",
+      "cancelDownload": "Stop downloading {{name}}",
+      "legend": {
+        "open": "How models are graded",
+        "accuracyNote": "For each of your languages: how many words a model got wrong in our test recordings.",
+        "speedNote": {
+          "accelerated": "How long 30 seconds of speech takes to type out on our test laptop’s graphics chip. This computer may differ.",
+          "cpu": "How long 30 seconds of speech takes to type out on our test laptop’s processor. This computer may differ."
+        },
+        "marks": "? hasn’t been measured yet. — doesn’t hear that language."
+      },
+      "retiredNotice": {
+        "title": "Old models no longer work with Kothabunon",
+        "description": "They're taking up {{size}} on your computer.",
+        "delete": "Delete models",
+        "deleteFailed": "Some old models couldn't be deleted. Check the log for details."
+      },
+      "rescan": {
+        "label": "Rescan",
+        "tooltip": "Rescan for models added to the models folder or Hugging Face cache outside Kothabunon"
+      }
+    },
+    "advanced": {
+      "groups": {
+        "app": "App",
+        "output": "Output",
+        "transcription": "Transcription",
+        "history": "History",
+        "experimental": "Experimental"
+      },
+      "experimentalToggle": {
+        "label": "Experimental Features",
+        "description": "Enable experimental features that are still in development."
+      },
+      "lazyStreamClose": {
+        "label": "Keep Mic Open Between Transcriptions",
+        "description": "Keeps the microphone stream open for 30 seconds after recording stops, reducing latency for back-to-back transcriptions. May degrade Bluetooth audio quality while active."
+      },
+      "airpodsMode": {
+        "label": "AirPods Mode",
+        "description": "Automatically switches AirPods to the Mac for transcription when an iPhone is playing audio. Without this, recordings can come back silent."
+      },
+      "acceleration": {
+        "transcribe": {
+          "title": "Hardware Acceleration",
+          "description": "Choose the hardware used for transcription. Auto uses the GPU when available and falls back to the CPU."
+        },
+        "gpuDevice": {
+          "auto": "Auto"
+        }
+      },
+      "startHidden": {
+        "label": "Start Hidden",
+        "description": "Launch to system tray without opening the window."
+      },
+      "autostart": {
+        "label": "Launch on Startup",
+        "description": "Automatically start Kothabunon when you log in to your computer."
+      },
+      "showTrayIcon": {
+        "label": "Show Tray Icon",
+        "description": "Display the Kothabunon icon in the system tray."
+      },
+      "showDockIcon": {
+        "label": "Show in Dock",
+        "description": "Kothabunon lives in the menu bar. Turn this on to also keep it in the Dock while its window is open."
+      },
+      "overlay": {
+        "style": {
+          "title": "Overlay",
+          "description": "Choose the recording overlay: None hides it, Minimal shows a compact pill, Live shows transcription in real time as you speak (streaming-capable models only — look for the Streaming badge in the model picker). On Linux 'None' is recommended.",
+          "options": {
+            "none": "None",
+            "minimal": "Minimal",
+            "live": "Live"
+          }
+        },
+        "position": {
+          "title": "Overlay Position",
+          "description": "Where the overlay appears on screen during recording and transcription.",
+          "options": {
+            "bottom": "Bottom",
+            "top": "Top"
+          }
+        }
+      },
+      "pasteMethod": {
+        "title": "Paste Method",
+        "description": "Choose how text is inserted. Direct: simulates typing via system input. None: skips paste, only updates history/clipboard.",
+        "options": {
+          "clipboard": "Clipboard ({{modifier}}+V)",
+          "clipboardCtrlShiftV": "Clipboard (Ctrl+Shift+V)",
+          "clipboardShiftInsert": "Clipboard (Shift+Insert)",
+          "direct": "Direct",
+          "none": "None",
+          "externalScript": "External Script"
+        },
+        "externalScriptPlaceholder": "/path/to/your/script.sh"
+      },
+      "typingTool": {
+        "title": "Typing Tool",
+        "description": "Choose which Linux typing tool to use for Direct paste method. Auto will automatically detect and use the best available tool for your system.",
+        "options": {
+          "auto": "Auto (Recommended)"
+        }
+      },
+      "clipboardHandling": {
+        "title": "Clipboard Handling",
+        "description": "Don't Modify Clipboard preserves your current clipboard contents after transcription. Copy to Clipboard leaves the transcription result in your clipboard after pasting.",
+        "options": {
+          "dontModify": "Don't Modify Clipboard",
+          "copyToClipboard": "Copy to Clipboard"
+        }
+      },
+      "autoSubmit": {
+        "title": "Auto Submit",
+        "description": "Automatically send the selected key combination after text insertion. Cmd+Enter applies on macOS, while Windows/Linux use Super+Enter.",
+        "options": {
+          "off": "Off",
+          "enter": "Enter",
+          "cmdEnter": "Cmd+Enter",
+          "superEnter": "Super+Enter",
+          "ctrlEnter": "Ctrl+Enter"
+        }
+      },
+      "translateToEnglish": {
+        "label": "Translate to English",
+        "description": "Automatically translate speech from other languages to English during transcription."
+      },
+      "modelUnload": {
+        "title": "Unload Model",
+        "description": "Automatically free GPU/CPU memory when the model hasn't been used for the specified time",
+        "options": {
+          "never": "Never",
+          "immediately": "Immediately",
+          "min2": "After 2 minutes",
+          "min5": "After 5 minutes",
+          "min10": "After 10 minutes",
+          "min15": "After 15 minutes",
+          "hour1": "After 1 hour",
+          "sec15": "After 15 seconds (Debug)"
+        }
+      },
+      "customWords": {
+        "title": "Custom Words",
+        "description": "Help supported models recognize names and specialized terms. Fuzzy correction is currently limited to words using A–Z and numbers.",
+        "placeholder": "Add a word",
+        "add": "Add",
+        "remove": "Remove {{word}}",
+        "duplicate": "\"{{word}}\" already exists"
+      },
+      "voiceActivityDetection": {
+        "title": "Voice Activity Detection",
+        "description": "Filter silence from recordings. Streaming-capable models use a longer VAD tail; disabling VAD records raw audio."
+      },
+      "longFormChunking": {
+        "title": "Long Audio Chunking",
+        "description": "Splits long recordings at pauses before transcribing, which typically improves transcription performance. Transcribed files and long re-transcriptions are always split."
+      },
+      "languageDetection": {
+        "title": "Limit Auto to My Languages",
+        "description": "Auto only picks from your preferred languages, using a small language detector. Turn this on if Auto keeps choosing a language you don't speak",
+        "downloadHint": "Turning this on downloads a small language detector",
+        "downloadingHint": "Downloading the language detector. Turn this off to cancel"
+      },
+      "vadBackend": {
+        "title": "Voice Activity Backend",
+        "description": "Choose the detector used to filter silence. Earshot is experimental; switch back to Silero if speech is clipped or noise is retained.",
+        "options": {
+          "silero": "Silero",
+          "earshot": "Earshot"
+        }
+      },
+      "fillerWordRemoval": {
+        "title": "Remove Filler Words",
+        "description": "Removes common hesitation words from transcriptions. Turn off to keep them."
+      },
+      "chineseScript": {
+        "title": "Chinese Script",
+        "description": "Writes Mandarin and Cantonese transcriptions in Simplified characters, or in Traditional characters as written in Taiwan or Hong Kong. Other languages are left unchanged.",
+        "options": {
+          "asTranscribed": "As Transcribed",
+          "simplified": "Simplified",
+          "traditionalTw": "Traditional (Taiwan)",
+          "traditionalHk": "Traditional (Hong Kong)"
+        }
+      }
+    },
+    "postProcessing": {
+      "hotkey": {
+        "title": "Hotkey"
+      },
+      "api": {
+        "title": "API",
+        "provider": {
+          "title": "Provider",
+          "description": "Select an OpenAI-compatible or Anthropic-compatible provider."
+        },
+        "apiFormat": {
+          "title": "API Format",
+          "description": "Request format expected by your custom endpoint.",
+          "options": {
+            "openai": "OpenAI Compatible (Chat Completions)",
+            "anthropic": "Anthropic Messages"
+          }
+        },
+        "appleIntelligence": {
+          "unavailable": "Apple Intelligence is not available on this device. Requires an Apple Silicon Mac running macOS Tahoe (26.0) or later with Apple Intelligence enabled in System Settings."
+        },
+        "baseUrl": {
+          "title": "Base URL",
+          "description": "API base URL for the selected provider. Only the custom provider can be edited.",
+          "placeholder": "https://api.openai.com/v1",
+          "placeholderAnthropic": "https://api.anthropic.com/v1"
+        },
+        "apiKey": {
+          "title": "API Key",
+          "description": "API key for the selected provider.",
+          "placeholder": "sk-..."
+        },
+        "model": {
+          "title": "Model",
+          "descriptionCustom": "Provide the model identifier expected by your custom endpoint.",
+          "descriptionDefault": "Choose a model exposed by the selected provider.",
+          "placeholderWithOptions": "Search or select a model",
+          "placeholderNoOptions": "Type a model name",
+          "refreshModels": "Refresh models"
+        }
+      },
+      "prompts": {
+        "title": "Prompt",
+        "selectedPrompt": {
+          "title": "Selected Prompt",
+          "description": "Select a template for refining transcriptions or create a new one. Use ${output} inside the prompt text to reference the captured transcript."
+        },
+        "noPrompts": "No prompts available",
+        "selectPrompt": "Select a prompt",
+        "createNew": "Create New Prompt",
+        "promptLabel": "Prompt Label",
+        "promptLabelPlaceholder": "Enter prompt name",
+        "promptInstructions": "Prompt Instructions",
+        "promptInstructionsPlaceholder": "Write the instructions to run after transcription. Example: Improve grammar and clarity for the following text: ${output}",
+        "promptTip": "Tip: Use <code>${output}</code> to insert the transcribed text in your prompt.",
+        "updatePrompt": "Update Prompt",
+        "deletePrompt": "Delete Prompt",
+        "createPrompt": "Create Prompt",
+        "cancel": "Cancel",
+        "selectToEdit": "Select a prompt above to view and edit its details.",
+        "createFirst": "Click 'Create New Prompt' above to create your first post-processing prompt."
+      }
+    },
+    "history": {
+      "title": "History",
+      "openFolder": "Open Recordings Folder",
+      "loading": "Loading history...",
+      "empty": "No transcriptions yet. Start recording to build your history!",
+      "copyToClipboard": "Copy transcription to clipboard",
+      "copyError": "Failed to copy transcription to clipboard.",
+      "save": "Save transcription",
+      "unsave": "Remove from saved",
+      "delete": "Delete entry",
+      "deleteError": "Failed to delete entry. Please try again.",
+      "retranscribe": "Re-transcribe",
+      "cancelTranscription": "Cancel transcription",
+      "transcribing": "Transcribing...",
+      "transcriptionFailed": "Transcription failed. You can re-transcribe using the retry icon.",
+      "notTranscribed": "Not transcribed. You can transcribe it using the retry icon.",
+      "transcribeFile": "Transcribe File",
+      "mediaFiles": "Audio and video",
+      "fileUnsupported": "Couldn't read audio from {{name}}.",
+      "transcribeFailed": "Transcription failed. Please try again.",
+      "waiting": "Waiting to transcribe",
+      "transcribingPercent": "Transcribing, {{percent}}%",
+      "readingFile": "Reading file...",
+      "showMore": "Show more",
+      "showLess": "Show less",
+      "dropTitle": "Drop to transcribe",
+      "dropDescription": "It'll show up in History."
+    },
+    "debug": {
+      "title": "Debug",
+      "logDirectory": {
+        "title": "Log Directory",
+        "description": "Location where log files are stored"
+      },
+      "logLevel": {
+        "title": "Log Level",
+        "description": "Set the verbosity of logging"
+      },
+      "liveLogs": {
+        "title": "Live Logs",
+        "description": "Stream application logs in real time to diagnose issues without opening the log file. Only logs emitted while this panel is open are shown; respects the Log Level setting above.",
+        "live": "Live",
+        "paused": "Paused",
+        "pause": "Pause",
+        "resume": "Resume",
+        "copied": "Copied",
+        "lineCount": "{{count}} lines",
+        "empty": "Waiting for logs… Entries appear here as the app emits them."
+      },
+      "updateChecks": {
+        "label": "Check for Updates",
+        "description": "Automatically check for new versions of Kothabunon",
+        "lockedDescription": "Disabled by system configuration (Kothabunon_DISABLE_UPDATER)"
+      },
+      "whatsNewPreview": {
+        "title": "Preview What's New",
+        "description": "Open the latest bundled release note without marking it as seen",
+        "button": "Preview"
+      },
+      "onboardingPreview": {
+        "title": "Preview Onboarding",
+        "description": "Preview onboarding screens without changing permissions, models, or completion state",
+        "exitButton": "Exit Preview",
+        "choose": "Choose a screen",
+        "screens": {
+          "welcome": "Welcome",
+          "permissions": "Permissions",
+          "model": "Model",
+          "demo": "Demo",
+          "try": "Try it",
+          "done": "All set"
+        }
+      },
+      "onboardingRun": {
+        "title": "Run Onboarding",
+        "description": "Go through onboarding for real from the start: it asks for permissions, downloads models and saves your choices",
+        "button": "Start"
+      },
+      "modelMigration": {
+        "title": "Model Migration",
+        "description": "Open the old-format model update screen for real: it downloads replacements, switches models and deletes old files",
+        "button": "Open"
+      },
+      "soundTheme": {
+        "label": "Sound Theme",
+        "description": "Choose a sound theme for recording start and stop feedback"
+      },
+      "wordCorrectionThreshold": {
+        "title": "Word Correction Threshold",
+        "description": "Sensitivity for custom word corrections"
+      },
+      "historyLimit": {
+        "title": "History Limit",
+        "description": "Maximum number of history entries to keep",
+        "entries": "entries"
+      },
+      "recordingRetention": {
+        "title": "Auto-Delete Recordings",
+        "description": "Automatically delete old recordings to save space",
+        "never": "Never",
+        "preserveLimit": "Keep latest {{count}}",
+        "days3": "After 3 days",
+        "weeks2": "After 2 weeks",
+        "months3": "After 3 months",
+        "placeholder": "Select retention period..."
+      },
+      "alwaysOnMicrophone": {
+        "label": "Always-On Microphone",
+        "description": "Keep microphone active for faster response"
+      },
+      "clamshellMicrophone": {
+        "title": "Clamshell Microphone",
+        "description": "Microphone to use when laptop lid is closed"
+      },
+      "postProcessingToggle": {
+        "label": "Post Processing",
+        "description": "Enable AI-powered text refinement after transcription"
+      },
+      "muteWhileRecording": {
+        "label": "Mute While Recording",
+        "description": "Mute system audio during recording"
+      },
+      "appendTrailingSpace": {
+        "label": "Append Trailing Space",
+        "description": "Add a space after pasted transcription"
+      },
+      "keyboardImplementation": {
+        "title": "Keyboard Implementation",
+        "description": "Choose the keyboard shortcut backend.",
+        "bindingsReset": "Keyboard shortcuts were incompatible and reset to defaults"
+      },
+      "pasteDelay": {
+        "title": "Paste Delay (Before)",
+        "description": "Delay (in milliseconds) after copying text, before sending the paste keystroke. Increase if nothing gets pasted."
+      },
+      "pasteDelayAfter": {
+        "title": "Paste Delay (After)",
+        "description": "Delay (in milliseconds) after the paste keystroke, before restoring your previous clipboard. Increase if your old clipboard content is being pasted instead of the transcription."
+      },
+      "holdThreshold": {
+        "title": "Hold Threshold",
+        "description": "Auto mode only: how long (in milliseconds) the shortcut must be held before it counts as a hold instead of a tap. Lower if short holds keep leaving recording on; raise if deliberate taps get treated as holds."
+      },
+      "reliablePaste": {
+        "title": "Reliable Paste (Beta)",
+        "description": "Restore the clipboard only after the target app actually reads the transcription, instead of after a fixed delay. Intended to fix old clipboard content being pasted under system load. Requires a clipboard paste method; macOS and Windows only."
+      },
+      "recordingBuffer": {
+        "title": "Extra Recording Buffer",
+        "description": "Extra time (in milliseconds) to keep recording after you release the key, to capture trailing audio. 0 = no extra buffer."
+      },
+      "languageDetectionWindow": {
+        "title": "Language Detection Audio",
+        "description": "Seconds of speech the language detector hears. Longer is more accurate but slower."
+      },
+      "keyboardDiagnostic": {
+        "title": "Keyboard Diagnostic",
+        "description": "Checks whether keyboard events reach Kothabunon. Only event counts are recorded — never which keys you press.",
+        "run": "Run 10s diagnostic",
+        "running": "Listening… press your shortcut a few times (e.g. Option+Space)",
+        "secureInputLabel": "Secure Input",
+        "enabled": "enabled",
+        "disabled": "disabled",
+        "holder": "held by {{name}} (pid {{pid}})",
+        "holderUnknown": "no visible holder",
+        "keyDown": "Key down",
+        "keyUp": "Key up",
+        "flagsChanged": "Modifiers",
+        "mouse": "Mouse",
+        "verdictBlocked": "Secure Input is blocking key events — keyed shortcuts cannot work until it is resolved.",
+        "verdictSuspicious": "Modifier events arrived but no key events — something is suppressing keys even though Secure Input reports disabled. Please report this on GitHub.",
+        "verdictOk": "Key events are reaching Kothabunon normally.",
+        "verdictNoEvents": "No events captured — did you press any keys during the test?",
+        "failed": "Diagnostic failed: {{error}}"
+      }
+    }
+  },
+  "footer": {
+    "checkingUpdates": "আপডেট দেখা হচ্ছে...",
+    "updateAvailableShort": "আপডেট আছে",
+    "upToDate": "সর্বশেষ",
+    "checkForUpdates": "আপডেট দেখুন",
+    "madeBy": "তৈরি করেছেন TA Shanto",
+    "updateCheckingDisabled": "Update Checking Disabled",
+    "downloading": "Downloading... {{progress}}%",
+    "installing": "Installing...",
+    "preparing": "Preparing...",
+    "portableUpdateTitle": "Manual update required",
+    "portableUpdateMessage": "Portable installs cannot be updated automatically. Download the installer for your system below, run it, and install to the same folder — your Data/ folder (settings, models, recordings) is kept in place.",
+    "portableUpdateButton": "Download installer",
+    "portableUpdateBrowseMessage": "Portable installs cannot be updated automatically. Download the latest version for your system from GitHub Releases and install it to the same folder — your Data/ folder (settings, models, recordings) is kept in place.",
+    "portableUpdateBrowseButton": "Open GitHub Releases"
+  },
+  "common": {
+    "loading": "লোড হচ্ছে...",
+    "delete": "মুছুন",
+    "close": "বন্ধ",
+    "open": "খুলুন",
+    "copy": "কপি",
+    "clear": "পরিষ্কার",
+    "playbackPosition": "Playback position",
+    "resetSetting": "Reset {{setting}} to default",
+    "noOptionsFound": "No options found"
+  },
+  "overlay": {
+    "transcribing": "লেখা হচ্ছে...",
+    "processing": "প্রসেস হচ্ছে...",
+    "loadingModel": "মডেল লোড হচ্ছে..."
+  },
+  "modelTable": {
+    "tags": {
+      "preview": "Live preview",
+      "previewTitle": "Shows your words in the Live overlay while you talk, then types them when you stop",
+      "translate": "Translates",
+      "translateTitle": "Can turn what you say into English text. Turn it on in settings"
+    },
+    "rubric": {
+      "gradeTitle": "{{language}} accuracy: {{grade}}",
+      "accuracyTitle": "{{language}} accuracy",
+      "overallTitle": "Accuracy in your languages: {{grade}}",
+      "overall": "Accuracy in your languages",
+      "meaning": {
+        "A": "Very few mistakes: your words usually come out as you said them",
+        "B": "Some mistakes: expect to fix a word here and there",
+        "C": "Frequent mistakes: some details may get lost",
+        "D": "Many mistakes: expect to check and correct what it types",
+        "F": "Often unclear: much of what you say may come out wrong"
+      },
+      "unsupported": "This model doesn't understand {{language}}, so it can't type it",
+      "unrated": "This model understands {{language}}, but we haven't measured how well yet",
+      "under": "under {{max}}%",
+      "between": "{{min}} to {{max}}%",
+      "over": "{{min}}% or more",
+      "speedTitle": "Speed: {{speed}}",
+      "speedName": {
+        "0": "Very slow",
+        "1": "Slow",
+        "2": "Moderate",
+        "3": "Fast",
+        "4": "Very fast"
+      },
+      "speedMeaning": {
+        "0": "Your words appear after a long wait",
+        "1": "Your words appear after a wait",
+        "2": "Your words appear after a short wait",
+        "3": "Your words appear almost right away",
+        "4": "Your words appear right away"
+      },
+      "speedPreview": "{{meaning}}, with a live preview while you talk",
+      "untimed": "We haven't measured how fast it is yet",
+      "underSeconds": "under {{max}} s",
+      "betweenSeconds": "{{min}} to {{max}} s",
+      "overSeconds": "{{min}} s or more"
+    },
+    "roles": {
+      "recommended": "Recommended",
+      "faster": "Faster",
+      "accurate": "More accurate",
+      "fromAll": "From all models"
+    },
+    "speed": "Speed",
+    "size": "Size",
+    "accuracy": "Accuracy",
+    "search": "Search models",
+    "allLabel": "Speech models",
+    "noMatch": "Nothing matches “{{query}}”. Try a language, or a family like Whisper or Parakeet",
+    "noFilterMatch": "No models match these filters",
+    "speedUntested": "Speed not measured yet",
+    "speedWords": {
+      "0": "Very slow, words appear after a long wait",
+      "1": "Slow, words appear after a wait",
+      "2": "Moderate, words appear after a short wait",
+      "3": "Fast, words appear almost right away",
+      "4": "Very fast, words appear right away"
+    },
+    "speedWordsPreview": {
+      "0": "Very slow, with a live preview while you talk",
+      "1": "Slow, with a live preview while you talk",
+      "2": "Moderate, with a live preview while you talk",
+      "3": "Fast, with a live preview while you talk",
+      "4": "Very fast, with a live preview while you talk"
+    },
+    "missingLanguage": "Missing a language",
+    "allLanguages": "All",
+    "downloadingLine": "Downloading {{percent}}% of {{total}}",
+    "customLine": "Added from your models folder. Not graded.",
+    "legacyLine": "An older download. Not graded."
+  },
+  "languagePicker": {
+    "search": "Search languages",
+    "addAnother": "Add another",
+    "remove": "Remove {{language}}",
+    "alreadyAdded_one": "{{languages}} is already added.",
+    "alreadyAdded_other": "{{languages}} are already added."
+  },
+  "modelSelector": {
+    "custom": "Custom",
+    "streaming": "Streaming",
+    "active": "Active",
+    "noModelsAvailable": "No models available",
+    "verifying": "Verifying {{modelName}}...",
+    "verifyingGeneric": "Verifying...",
+    "downloading": "Downloading {{percentage}}%",
+    "downloadingMultiple": "Downloading {{count}} models...",
+    "modelReady": "Model Ready",
+    "loading": "Loading {{modelName}}...",
+    "loadingGeneric": "Loading...",
+    "modelError": "Model Error",
+    "modelUnloaded": "Model Unloaded",
+    "noModelDownloadRequired": "No Model - Download Required",
+    "downloadSpeed": "{{speed}} MB/s",
+    "lockedWhileTranscribing": "You can switch models once History finishes transcribing."
+  },
+  "whatsNew": {
+    "title": "New in Kothabunon v{{version}}"
+  },
+  "errors": {
+    "loadDirectory": "Error loading directory: {{error}}",
+    "micPermissionDeniedTitle": "Microphone Access Denied",
+    "micPermissionDenied": {
+      "generic": "Microphone access was denied by the operating system. Please grant microphone permission in your system settings.",
+      "windows": "Enable microphone access in Settings → Privacy & security → Microphone (including desktop app access).",
+      "macos": "Grant microphone access in System Settings → Privacy & Security → Microphone.",
+      "linux": "Grant microphone access in your system's sound or privacy settings."
+    },
+    "noInputDeviceTitle": "No Microphone Found",
+    "noInputDevice": "No audio input device was detected. Please connect a microphone or headset and try again.",
+    "microphoneSilentTitle": "Microphone Is Silent",
+    "microphoneSilent": "Your microphone sent only silence. Check that it isn't muted, or choose a different microphone in Settings.",
+    "recordingFailedTitle": "Failed to Start Recording",
+    "modelLoadFailed": "Kothabunon couldn't load this model. Try again or choose a different one.",
+    "modelLoadFailedTitle": "Failed to Load Model",
+    "noModelSelected": "Download or select a model in Settings > Models.",
+    "noModelSelectedTitle": "No Model Selected",
+    "modelDownloadFailed": "Download failed",
+    "pasteFailedTitle": "Failed to Paste Text",
+    "pasteFailed": "Text could not be pasted into the active application.",
+    "pasteBlockedElevatedTitle": "Can't Paste into Admin Apps",
+    "pasteBlockedElevated": "The active application is running as administrator, so Kothabunon can't paste into it. You can copy the transcript from History.",
+    "postProcessFailedTitle": "Pasted Without Post-Processing",
+    "postProcessFailed": "Post Process didn't finish, so the transcript was pasted as is.",
+    "filePostProcessFailedTitle": "Transcribed Without Post-Processing",
+    "filePostProcessFailed": "Post Process didn't finish, so the transcript was saved as is.",
+    "fileTranscriptionFailedTitle": "File Transcription Failed",
+    "transcriptionFailedTitle": "Transcription Failed"
+  },
+  "notices": {
+    "errorOne": "{{n}} error",
+    "errorMany": "{{n}} errors",
+    "warningOne": "{{n}} warning",
+    "warningMany": "{{n}} warnings",
+    "errorsAndWarnings": "{{errors}}, {{warnings}}"
+  },
+  "appLanguage": {
+    "title": "Application Language",
+    "description": "Change the language of the Kothabunon interface"
+  },
+  "theme": {
+    "title": "Application Theme",
+    "description": "Choose whether Kothabunon follows your system theme or stays light or dark",
+    "options": {
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark"
+    }
+  },
+  "secureInput": {
+    "blockedWithCulprit_one": "{{name}} may be blocking 1 shortcut",
+    "blockedWithCulprit_other": "{{name}} may be blocking {{count}} shortcuts",
+    "blockedNoCulprit_one": "macOS is temporarily blocking 1 shortcut",
+    "blockedNoCulprit_other": "macOS is temporarily blocking {{count}} shortcuts",
+    "recorderBlockedWithCulprit": "{{name}} may be blocking shortcut changes",
+    "recorderBlockedNoCulprit": "macOS is temporarily blocking shortcut changes",
+    "learnMore": "How to fix",
+    "recorderBlocked": "Can't record shortcuts right now — macOS Secure Input is blocking key events. Resolve the Secure Input warning first.",
+    "dismiss": "Dismiss"
+  }
+}
+
