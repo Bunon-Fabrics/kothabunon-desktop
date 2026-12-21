@@ -7,9 +7,9 @@ import {
 } from "./portableInstaller";
 
 const X64_SETUP =
-  "https://github.com/Kothabunon/Kothabunon-desktop/releases/download/v0.1.0/Kothabunon_0.1.0_x64-setup.exe";
+  "https://github.com/Bunon-Fabrics/kothabunon-desktop/releases/download/v0.1.0/Kothabunon_0.1.0_x64-setup.exe";
 const ARM64_SETUP =
-  "https://github.com/Kothabunon/Kothabunon-desktop/releases/download/v0.1.0/Kothabunon_0.1.0_arm64-setup.exe";
+  "https://github.com/Bunon-Fabrics/kothabunon-desktop/releases/download/v0.1.0/Kothabunon_0.1.0_arm64-setup.exe";
 
 // Trimmed copy of the real latest.json served from the updater endpoint.
 const manifest = {
@@ -17,11 +17,11 @@ const manifest = {
   platforms: {
     "windows-x86_64-nsis": { url: X64_SETUP, signature: "…" },
     "windows-x86_64-msi": {
-      url: "https://github.com/Kothabunon/Kothabunon-desktop/releases/download/v0.1.0/Kothabunon_0.1.0_x64_en-US.msi",
+      url: "https://github.com/Bunon-Fabrics/kothabunon-desktop/releases/download/v0.1.0/Kothabunon_0.1.0_x64_en-US.msi",
     },
     "windows-aarch64-nsis": { url: ARM64_SETUP, signature: "…" },
     "darwin-aarch64": {
-      url: "https://github.com/Kothabunon/Kothabunon-desktop/releases/download/v0.1.0/Kothabunon_aarch64.app.tar.gz",
+      url: "https://github.com/Bunon-Fabrics/kothabunon-desktop/releases/download/v0.1.0/Kothabunon_aarch64.app.tar.gz",
     },
   },
 };

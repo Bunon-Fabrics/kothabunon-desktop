@@ -77,7 +77,7 @@ This guide covers how to set up the development environment and build Kothabunon
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Kothabunon/Kothabunon-desktop.git
+git clone https://github.com/Bunon-Fabrics/kothabunon-desktop.git
 cd Kothabunon
 ```
 

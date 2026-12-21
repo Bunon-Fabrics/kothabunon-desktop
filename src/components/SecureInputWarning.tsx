@@ -7,7 +7,7 @@ import { commands, type SecureInputStatus } from "@/bindings";
 
 // Detailed remediation steps live in the docs rather than in the banner
 export const SECURE_INPUT_HELP_URL =
-  "https://Kothabunon.tashanto.com/docs/macos.html#keys";
+  "https://kotha.bunonfabrics.com/docs/macos.html#keys";
 
 /**
  * Compact warning banner shown while macOS Secure Input is stuck on.

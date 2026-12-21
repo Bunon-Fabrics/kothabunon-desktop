@@ -5,10 +5,10 @@ Issues and pull requests are welcome in **English or Bangla**.
 
 ## Ways to help
 
-- **Test it** on your computer and report problems (see [issues](https://github.com/Kothabunon/Kothabunon-desktop/issues)).
+- **Test it** on your computer and report problems (see [issues](https://github.com/Bunon-Fabrics/kothabunon-desktop/issues)).
 - **Wrong Bangla?** Open a _Wrong transcription_ issue with what you said and what appeared.
 - **Translate** the interface into your language (`src/i18n/locales/<code>/translation.json`).
-- **Code:** bugs first, then anything on the [roadmap](https://github.com/Kothabunon/Kothabunon/blob/main/docs/ROADMAP.md).
+- **Code:** bugs first, then anything on the [roadmap](https://github.com/Bunon-Fabrics/kothabunon-desktop/blob/main/docs/ROADMAP.md).
 
 ## Development
 

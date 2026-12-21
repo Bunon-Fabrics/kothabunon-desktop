@@ -80,15 +80,15 @@
       }
     },
     "publisher": "Kothabunon contributors",
-    "homepage": "https://Kothabunon.tashanto.com",
+    "homepage": "https://kotha.bunonfabrics.com",
     "copyright": "Kothabunon contributors; based on Kothabunon by CJ Pais (MIT)"
   },
   "plugins": {
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDJFMDgwRkFGM0U0NzBGRjAKUldUd0QwYytydzhJTGlWa2lwd0tlRGtaMjJLN1RTZUUrYXNEcGhBMy81Q2g2NU9LUGN2MC9aWkMK",
       "endpoints": [
-        "https://Kothabunon.tashanto.com/updater.json",
-        "https://github.com/Kothabunon/Kothabunon-desktop/releases/latest/download/latest.json"
+        "https://kotha.bunonfabrics.com/updater.json",
+        "https://github.com/Bunon-Fabrics/kothabunon-desktop/releases/latest/download/latest.json"
       ]
     }
   }
